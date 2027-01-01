@@ -642,3 +642,35 @@ ul {
     transform: translateY(-3px);
     box-shadow: 0 6px 18px rgba(99, 91, 255, 0.25);
 }
+/* Detailed About Me Section */
+
+.about-card h3 {
+    font-size: 22px;
+    color: #635bff;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.about-card h3:first-child {
+    margin-top: 0;
+}
+
+.about-card h3 i {
+    margin-right: 8px;
+}
+
+.about-card p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #475569;
+    margin-bottom: 14px;
+}
+
+.about-card .tags {
+    margin-top: 15px;
+}
+
+.about-card .tags span {
+    font-size: 13px;
+    padding: 8px 15px;
+}
