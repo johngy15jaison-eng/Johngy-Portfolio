@@ -614,3 +614,31 @@ ul {
         scroll-behavior: auto !important;
     }
 }
+/* Project Buttons */
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.source-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border-radius: 10px;
+    background: #17233d;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.source-btn:hover {
+    background: #635bff;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(99, 91, 255, 0.25);
+}
