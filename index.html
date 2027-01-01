@@ -1,16 +1,344 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Johngy Jaison | Portfolio</title>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Johngy Jaison | Developer Portfolio</title>
 
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 </head>
+
 <body>
 
-    <h1>Johngy Jaison</h1>
+    <!-- Navigation -->
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                &lt;JJ /&gt;
+            </a>
+
+            <ul class="nav-links">
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#about">About</a></li>
+
+                <li><a href="#projects">Projects</a></li>
+
+                <li><a href="#skills">Skills</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Hero Section -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <span class="availability">
+                ● Open to Opportunities
+            </span>
+
+            <p class="intro">Hello, I'm</p>
+
+            <h1>Johngy Jaison</h1>
+
+            <h2>Creative Developer & AI Enthusiast</h2>
+
+            <p class="hero-description">
+                B.Sc. Computer Science student passionate
+                about web development, artificial intelligence,
+                machine learning and intelligent digital solutions.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="primary-btn">
+                    Explore Projects
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#contact" class="secondary-btn">
+                    Contact Me
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Developer Terminal -->
+
+        <div class="terminal">
+
+            <div class="terminal-header">
+
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+
+                <span class="terminal-title">
+                    developer.js
+                </span>
+
+            </div>
+
+            <div class="terminal-body">
+
+                <p>const developer = {</p>
+
+                <p>&nbsp; name: "Johngy Jaison",</p>
+
+                <p>&nbsp; degree: "B.Sc. CS",</p>
+
+                <p>&nbsp; role: "Web Developer",</p>
+
+                <p>&nbsp; interest: "AI & ML",</p>
+
+                <p>&nbsp; passion: "Building Solutions"</p>
+
+                <p>};</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+
+    <section id="about" class="section">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-card">
+
+            <p>
+                I am a B.Sc. Computer Science student with
+                a strong interest in web development,
+                artificial intelligence and machine learning.
+                I enjoy creating practical projects that solve
+                real-world problems using modern technologies.
+            </p>
+
+            <p>
+                I have completed a Machine Learning internship
+                at ICT Academy of Kerala.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+
+    <section id="projects" class="section">
+
+        <h2 class="section-title">Featured Projects</h2>
+
+        <p class="section-subtitle">
+            A collection of my recent development projects.
+        </p>
+
+        <div class="project-grid">
+
+
+            <!-- Project 1 -->
+
+            <article class="project-card">
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-brain"></i>
+                </div>
+
+                <span class="project-number">PROJECT 01</span>
+
+                <h3>DecisionTrace AI</h3>
+
+                <p>
+                    A meeting intelligence system for tracking
+                    decisions, tasks and possible contradictions
+                    across meetings.
+                </p>
+
+                <div class="tags">
+                    <span>JavaScript</span>
+                    <span>AI</span>
+                    <span>Web App</span>
+                </div>
+
+            </article>
+
+
+            <!-- Project 2 -->
+
+            <article class="project-card">
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                </div>
+
+                <span class="project-number">PROJECT 02</span>
+
+                <h3>ShelfLife</h3>
+
+                <p>
+                    An inventory analytics system that monitors
+                    product expiry and helps reduce product waste.
+                </p>
+
+                <div class="tags">
+                    <span>SQL</span>
+                    <span>Analytics</span>
+                    <span>Inventory</span>
+                </div>
+
+            </article>
+
+
+            <!-- Project 3 -->
+
+            <article class="project-card">
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+
+                <span class="project-number">PROJECT 03</span>
+
+                <h3>Responsive Pricing Table</h3>
+
+                <p>
+                    A responsive pricing comparison website
+                    designed for modern desktop and mobile screens.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>Responsive</span>
+                </div>
+
+            </article>
+
+
+            <!-- Project 4 -->
+
+            <article class="project-card">
+
+                <div class="project-icon">
+                    <i class="fa-solid fa-utensils"></i>
+                </div>
+
+                <span class="project-number">PROJECT 04</span>
+
+                <h3>Semantic Cooking Blog</h3>
+
+                <p>
+                    A cooking and recipe blog built using
+                    semantic HTML elements and modern CSS.
+                </p>
+
+                <div class="tags">
+                    <span>Semantic HTML</span>
+                    <span>CSS</span>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills Section -->
+
+    <section id="skills" class="section">
+
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">Python</div>
+            <div class="skill-card">Java</div>
+            <div class="skill-card">C++</div>
+            <div class="skill-card">PHP</div>
+            <div class="skill-card">HTML5</div>
+            <div class="skill-card">CSS3</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">MySQL</div>
+            <div class="skill-card">Machine Learning</div>
+            <div class="skill-card">Git & GitHub</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+
+    <section id="contact" class="section">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-card">
+
+            <p>
+                Interested in working together?
+                Let's connect and build something great.
+            </p>
+
+            <a href="https://github.com/johngy15jaison-eng"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="primary-btn">
+
+                <i class="fa-brands fa-github"></i>
+                My GitHub
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer class="footer">
+
+        <p>
+            © 2027 Johngy Jaison | Developer Portfolio
+        </p>
+
+    </footer>
 
     <script src="script.js"></script>
+
 </body>
+
 </html>
