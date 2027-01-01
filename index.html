@@ -15,6 +15,7 @@
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
     <style>
+
         * {
             margin: 0;
             padding: 0;
@@ -44,7 +45,7 @@
             position: sticky;
             top: 0;
             z-index: 1000;
-            background: rgba(255, 255, 255, 0.97);
+            background: white;
             border-bottom: 1px solid #e5def5;
             box-shadow: 0 3px 15px rgba(80, 50, 130, 0.06);
         }
@@ -390,9 +391,10 @@
             font-size: 14px;
         }
 
-        /* Mobile Responsive */
+        /* Tablet Responsive */
 
         @media (max-width: 900px) {
+
             .hero {
                 grid-template-columns: 1fr;
             }
@@ -400,9 +402,13 @@
             .skills-grid {
                 grid-template-columns: repeat(3, 1fr);
             }
+
         }
 
+        /* Mobile Responsive */
+
         @media (max-width: 600px) {
+
             .navbar {
                 flex-direction: column;
                 gap: 10px;
@@ -440,8 +446,11 @@
             .skills-grid {
                 grid-template-columns: repeat(2, 1fr);
             }
+
         }
+
     </style>
+
 </head>
 
 <body>
@@ -449,6 +458,7 @@
     <!-- Navigation -->
 
     <header class="header">
+
         <nav class="navbar">
 
             <a href="#home" class="logo">
@@ -456,14 +466,17 @@
             </a>
 
             <ul class="nav-links">
+
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#contact">Contact</a></li>
+
             </ul>
 
         </nav>
+
     </header>
 
 
@@ -492,8 +505,11 @@
             <div class="hero-buttons">
 
                 <a href="#projects" class="primary-btn">
+
                     Explore Projects
+
                     <i class="fa-solid fa-arrow-right"></i>
+
                 </a>
 
                 <a href="#contact" class="secondary-btn">
@@ -524,11 +540,17 @@
             <div class="terminal-body">
 
                 <p>const developer = {</p>
+
                 <p>&nbsp; name: "Johngy Jaison",</p>
+
                 <p>&nbsp; degree: "B.Sc. CS",</p>
+
                 <p>&nbsp; role: "Web Developer",</p>
+
                 <p>&nbsp; interest: "AI & ML",</p>
+
                 <p>&nbsp; passion: "Building Solutions"</p>
+
                 <p>};</p>
 
             </div>
@@ -538,7 +560,7 @@
     </section>
 
 
-    <!-- Detailed About Me Section -->
+    <!-- About Me Section -->
 
     <section id="about" class="section">
 
@@ -646,9 +668,38 @@
             </p>
 
             <p>
-                My projects include DecisionTrace AI,
-                ShelfLife, Responsive Pricing Table and
-                Semantic Cooking Blog.
+                My recent projects include:
+            </p>
+
+            <p>
+                <strong>1. DecisionTrace AI</strong><br>
+                A meeting intelligence system for tracking
+                decisions, tasks and possible contradictions
+                across meetings.
+            </p>
+
+            <p>
+                <strong>
+                    2. Product Expiry and Waste Reduction System
+                </strong><br>
+
+                An inventory analytics system that tracks
+                product expiry dates, identifies critical
+                and expired products, calculates potential
+                financial losses and helps reduce product
+                waste using SQL.
+            </p>
+
+            <p>
+                <strong>3. Responsive Pricing Table</strong><br>
+                A responsive website designed to compare
+                pricing plans across different screen sizes.
+            </p>
+
+            <p>
+                <strong>4. Semantic Cooking Blog</strong><br>
+                A cooking and recipe website developed using
+                semantic HTML elements and CSS.
             </p>
 
             <p>
@@ -720,7 +771,9 @@
                     <i class="fa-solid fa-brain"></i>
                 </div>
 
-                <span class="project-number">PROJECT 01</span>
+                <span class="project-number">
+                    PROJECT 01
+                </span>
 
                 <h3>DecisionTrace AI</h3>
 
@@ -731,9 +784,11 @@
                 </p>
 
                 <div class="tags">
+
                     <span>JavaScript</span>
                     <span>AI</span>
                     <span>Web App</span>
+
                 </div>
 
                 <div class="project-links">
@@ -761,19 +816,27 @@
                     <i class="fa-solid fa-boxes-stacked"></i>
                 </div>
 
-                <span class="project-number">PROJECT 02</span>
+                <span class="project-number">
+                    PROJECT 02
+                </span>
 
-                <h3>ShelfLife</h3>
+                <h3>Product Expiry and Waste Reduction System</h3>
 
                 <p>
-                    An inventory analytics system that monitors
-                    product expiry and helps reduce product waste.
+                    A smart inventory management system that
+                    tracks product expiry dates, identifies
+                    critical and expired products, calculates
+                    potential financial losses, and helps
+                    reduce product waste using SQL.
                 </p>
 
                 <div class="tags">
+
                     <span>SQL</span>
                     <span>Analytics</span>
                     <span>Inventory</span>
+                    <span>Waste Reduction</span>
+
                 </div>
 
                 <div class="project-links">
@@ -801,7 +864,9 @@
                     <i class="fa-solid fa-layer-group"></i>
                 </div>
 
-                <span class="project-number">PROJECT 03</span>
+                <span class="project-number">
+                    PROJECT 03
+                </span>
 
                 <h3>Responsive Pricing Table</h3>
 
@@ -811,9 +876,11 @@
                 </p>
 
                 <div class="tags">
+
                     <span>HTML</span>
                     <span>CSS</span>
                     <span>Responsive</span>
+
                 </div>
 
                 <div class="project-links">
@@ -841,7 +908,9 @@
                     <i class="fa-solid fa-utensils"></i>
                 </div>
 
-                <span class="project-number">PROJECT 04</span>
+                <span class="project-number">
+                    PROJECT 04
+                </span>
 
                 <h3>Semantic Cooking Blog</h3>
 
@@ -851,8 +920,10 @@
                 </p>
 
                 <div class="tags">
+
                     <span>Semantic HTML</span>
                     <span>CSS</span>
+
                 </div>
 
                 <div class="project-links">
